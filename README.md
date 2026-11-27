@@ -4,4 +4,6 @@
 
 Requires Windows 10 or 11 on x64. No Git LFS or separate Python installation is required.
 
-SHA-256: `a51b5044f33240e61621148f1880bb05222596b1663ab6eafeb4232668c6ad5d`
+SHA-256: `d7157f7300db7d9434d8d1d2f58fb6f37719aa940e92f27696a43f969b0644b8`
+
+The [Materials Project CIF library](https://github.com/Souradeepm/Ghanadravya-Downloads/releases/download/v1.3.2/cifs_materials_project.zip) is available separately.
